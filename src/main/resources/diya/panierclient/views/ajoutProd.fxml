@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="diya.panierclient.Controller.ProduitController">
+    <children>
+        <Button layoutX="236.0" layoutY="33.0" mnemonicParsing="false" text="AjoutProduit" />
+        <Pane layoutX="42.0" layoutY="118.0" prefHeight="227.0" prefWidth="454.0" style="-fx-background-color: pink;">
+            <children>
+                <Label layoutX="34.0" layoutY="30.0" text="Libelle" />
+                <TextField fx:id="Lib" layoutX="100.0" layoutY="26.0" />
+
+                <Button layoutX="379.0" layoutY="157.0" mnemonicParsing="false" onAction="#ajoutProduit" style="-fx-background-color: green;" text="Ajouter" />
+                <Button layoutX="376.0" layoutY="85.0" mnemonicParsing="false" onAction="#modifierProduit" style="-fx-background-color: green;" text="Modifier" />
+                <Button layoutX="351.0" layoutY="26.0" mnemonicParsing="false" onAction="#" style="-fx-background-color: green;" text="Supprimer" />
+                <DatePicker fx:id="DatePr" layoutX="174.0" layoutY="122.0" />
+                <Label layoutX="74.0" layoutY="126.0" text="Date peremption" />
+            <Label layoutX="37.0" layoutY="76.0" text="Quantite" />
+            <TextField fx:id="Qte" layoutX="100.0" layoutY="72.0" />
+            <TextField fx:id="PrU" layoutX="112.0" layoutY="169.0" />
+            <Label layoutX="38.0" layoutY="173.0" text="Prix Unit" />
+            </children>
+        </Pane>
+    </children>
+</AnchorPane>

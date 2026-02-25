@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="diya.panierclient.HelloController">
+    <top>
+        <Pane prefHeight="48.0" prefWidth="600.0" style="-fx-background-color: pink;" BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar layoutX="181.0" layoutY="12.0">
+                    <menus>
+                        <Menu mnemonicParsing="false" text="Accueil">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Close" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Panier">
+                            <items>
+                                <MenuItem onAction="#afficheAjoutPanier" mnemonicParsing="false" text="Ajout Panier"/>
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Produit">
+                            <items>
+                                <MenuItem onAction="#afficherAjoutProduit" mnemonicParsing="false" text="Ajout Produit "/>
+                                <MenuItem onAction="#afficherListeProduit" mnemonicParsing="false" text="Lister Produit " />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="LignePanier">
+                            <items>
+                                <MenuItem onAction="#afficherAjoutLignePanier" mnemonicParsing="false" text="Ajout Ligne Panier "/>
+                                <MenuItem onAction="#afficherListeLignePanier" mnemonicParsing="false" text="Lister Ligne Panier " />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+            </children>
+        </Pane>
+    </top>
+    <center>
+        <StackPane fx:id="stackPane"></StackPane>
+    </center>
+</BorderPane>
